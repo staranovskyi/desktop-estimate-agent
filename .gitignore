@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.*
+*.key
+info.txt
+
+# Real project data (only the synthetic sample belongs in the repo)
+codes.json
+codes_after_comparation.json
+codes_report.json
+codes_report.txt
+data/real/
+*.avk
+*.doc
+*.docx
+*.xls
+*.xlsx
+
+# Estimate screenshots / debug output
+cap_*.png
+last_capture.png
+dumps/
+screenshots/
+*.log
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/

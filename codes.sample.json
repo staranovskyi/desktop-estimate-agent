@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "object": "Warehouse refurbishment (synthetic demo, fictional data)",
+    "scope": "Local estimate, preparatory works: Section 1 (Demolition), Section 2 (Earthworks)",
+    "match_anchor": ["name", "unit"],
+    "status_legend": {
+      "corpus": "direct hit in the estimate corpus; mismatch = alarm",
+      "lattice": "derived from a parametric-family lattice; mismatch possible",
+      "class": "generic class name, subtype not in the name; mismatch expected",
+      "user_confirmed": "verified against a real estimate"
+    },
+    "row_number_field": "n",
+    "quantity_source": "bill of quantities, by name"
+  },
+  "rows": [
+    {
+      "n": 1,
+      "section": 1,
+      "name": "Dismantling of steel-framed gates with sliding or swing leaves and wickets",
+      "unit": "100m2",
+      "code": "DM10-34-1",
+      "modifiers": ["k=0.7"],
+      "status": "user_confirmed",
+      "quantity": "9"
+    },
+    {
+      "n": 2,
+      "section": 1,
+      "name": "Removal of sheet-steel roof covering, 0.7 mm thick",
+      "unit": "100m2",
+      "code": "DM46-40-2",
+      "modifiers": [],
+      "status": "user_confirmed",
+      "quantity": "12"
+    },
+    {
+      "n": 3,
+      "section": 1,
+      "name": "Dismantling of metal structures",
+      "unit": "t",
+      "code": "DM46-19-1",
+      "modifiers": [],
+      "status": "class",
+      "quantity": "3.9"
+    },
+    {
+      "n": 4,
+      "section": 2,
+      "name": "Excavation with loading onto dump trucks, crawler excavator, 0.4 m3 bucket, soil group 1",
+      "unit": "1000m3",
+      "code": "ER1-25-2",
+      "modifiers": [],
+      "status": "user_confirmed",
+      "quantity": "2.4"
+    },
+    {
+      "n": 5,
+      "section": 2,
+      "name": "Add for each further 10 m of soil transport beyond 10 m, bulldozer 96 kW, soil group 2",
+      "unit": "1000m3",
+      "code": "ER1-25-10",
+      "modifiers": ["k=10"],
+      "status": "lattice",
+      "quantity": "2.4"
+    }
+  ],
+  "auxiliary_rows": [
+    {
+      "matches": "SC1545-104",
+      "name_contains": "scrap",
+      "role": "returned scrap: accompanying item, not a standalone work"
+    },
+    {
+      "matches": "^Section",
+      "role": "section header"
+    },
+    {
+      "matches": "^\\*",
+      "role": "comment note"
+    }
+  ]
+}
